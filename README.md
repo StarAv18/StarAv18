@@ -165,9 +165,9 @@ An end-to-end data analytics project focused on extracting vendor-level performa
 </details>
 
 <details>
-<summary><b>Satellite Image Classification using ResNet-18</b> · PyTorch · Computer Vision</summary>
+<summary><b>TerraWatch AI</b> · PyTorch · Computer Vision</summary>
 
-### Satellite Image Classification using ResNet-18
+### TerraWatch AI: Satellite Image Classification
 
 A computer-vision project developed as part of **CSOT'26**, focused on multi-class satellite image classification using a ResNet-18 architecture.
 
@@ -175,10 +175,10 @@ A computer-vision project developed as part of **CSOT'26**, focused on multi-cla
 |:---|:---|
 | **Stack** | PyTorch · ResNet-18 · Computer Vision |
 | **Scale** | Multi-class satellite imagery |
-| **Performance** | **98%+ accuracy** |
+| **Performance** | **97.19% accuracy** on 4,050 held-out EuroSAT tiles |
 | **Security** | Controlled training and evaluation workflow |
 | **Impact** | Outperformed baseline CNN architectures |
-| **Repository** | [GitHub Profile](https://github.com/StarAv18) |
+| **Repository** | [TerraWatch AI repository](https://github.com/StarAv18/-Satellite-Image-Classification-using-ResNet-18-CSOT-26-) |
 
 ### Engineering Scope
 
@@ -186,7 +186,6 @@ A computer-vision project developed as part of **CSOT'26**, focused on multi-cla
 - Applied **transfer learning** to improve model performance.
 - Implemented **data augmentation** to improve robustness.
 - Developed training and evaluation workflows using **PyTorch**.
-- Achieved **98%+ accuracy**.
 - Outperformed baseline CNN architectures.
 
 </details>
